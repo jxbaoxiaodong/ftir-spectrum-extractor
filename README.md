@@ -169,6 +169,10 @@ On [ftir.fun](https://ftir.fun) you can:
 
 **Try it online:** https://ftir.fun/spectrum/upload-image/
 
+## Status and contributing
+
+This project is maintained and accepts bug reports and pull requests through GitHub Issues. If you use the extractor for another spectroscopy technique, share your axis-mapping changes so others can reuse them.
+
 ## License
 
 MIT

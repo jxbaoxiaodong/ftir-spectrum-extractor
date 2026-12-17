@@ -169,6 +169,10 @@ ftir-spectrum-extractor/
 
 **在线使用：** https://ftir.fun/spectrum/upload-image/
 
+## 维护与贡献
+
+本项目持续维护，欢迎通过 GitHub Issues 提交问题和拉取请求。如果你把提取器用于其他光谱技术，也欢迎分享坐标轴映射的改动，方便其他人复用。
+
 ## 许可证
 
 MIT
