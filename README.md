@@ -171,7 +171,7 @@ On [ftir.fun](https://ftir.fun) you can:
 
 ## Status and contributing
 
-This project is maintained and accepts bug reports and pull requests through GitHub Issues. If you use the extractor for another spectroscopy technique, share your axis-mapping changes so others can reuse them.
+This project is maintained by Hongbo Lin ([@jxbaoxiaodong](https://github.com/jxbaoxiaodong)) and accepts bug reports and pull requests through GitHub Issues. If you use the extractor for another spectroscopy technique, share your axis-mapping changes so others can reuse them.
 
 ## License
 
